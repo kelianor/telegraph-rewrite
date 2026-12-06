@@ -1,0 +1,23 @@
+{
+  "name": "telegraph",
+  "version": "1.0.0",
+  "description": "Simple messenger with groups, topics, messages written in TypeScript",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev --workspace=@telegraph/web",
+    "dev:api": "npm run dev --workspace=@telegraph/api",
+    "build": "npm run build --workspaces --if-present",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present"
+  },
+  "author": "kelianor",
+  "license": "ISC",
+  "devDependencies": {
+    "oxlint": "^1.96.0"
+  },
+  "lint": "oxlint apps packages"
+}
